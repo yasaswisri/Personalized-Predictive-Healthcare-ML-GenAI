@@ -212,8 +212,13 @@ import google.generativeai as genai
 from .models import PredictionHistory 
 
 # Configure Gemini API (replace with your key or comment if not using it)
-API_KEY = 'AIzaSyAR4Le7R5Wq0R5Pckm0lB24gu_yyfE6o_0'
-genai.configure(api_key=API_KEY)
+import os
+from dotenv import load_dotenv
+import google.generativeai as genai
+
+load_dotenv()
+
+genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 
 # Load ML components once at the top (recommended)
 best_model = joblib.load("media/best_model.pkl")
