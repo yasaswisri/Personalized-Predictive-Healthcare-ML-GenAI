@@ -87,4 +87,4 @@ python manage.py runserver
 
 ## 👩‍💻 Author
 
-**Yasaswi Sri**
+**YasaswiSri**
